@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/Note.css" />
+    <link rel="stylesheet" href="css/Global.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Daily Manager</div>
+      <ul class="nav-links">
+        <li><a href="Index.html">Dashboard</a></li>
+        <li><a href="Habit.html">Habits</a></li>
+        <li><a href="Planner.html">Planner</a></li>
+        <li><a href="Progress.html">Progress</a></li>
+        <li><a href="Note.html">Note</a></li>
+        <li><a href="Profile.html">Profile</a></li>
+      </ul>
+    </nav>
+    <main class="container">
+      <header class="page-header fade-in">
+        <h1 id="greeting-message">Quick Notes</h1>
+        <p id="current-date">Take notes and stay organized.</p>
+      </header>
+      <section class="notes-section fade-in">
+        <div class="notes-header">
+          <input
+            type="text"
+            id="new-note-input"
+            placeholder="Write your note here..."
+          />
+          <button id="add-note-btn" class="btn">Save Note</button>
+        </div>
+      </section>
+      <ul class="notes-list">
+        <!-- Data populated dynamically via Javascript -->
+      </ul>
+    </main>
+    <script src="Javascript/Global.js"></script>
+    <script src="Javascript/Note.js"></script>
+  </body>
+  
+</html>

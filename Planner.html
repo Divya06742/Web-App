@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/Planner.css" />
+    <link rel="stylesheet" href="css/Global.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Daily Manager</div>
+      <ul class="nav-links">
+        <li><a href="Index.html">Dashboard</a></li>
+        <li><a href="Habit.html">Habits</a></li>
+        <li><a href="Planner.html">Planner</a></li>
+        <li><a href="Progress.html">Progress</a></li>
+        <li><a href="Note.html">Note</a></li>
+        <li><a href="Profile.html">Profile</a></li>
+      </ul>
+    </nav>
+    <main class="container">
+      <header class="page-header fade-in">
+        <h1 id="greeting-message">Daily Planner</h1>
+        <p id="current-date">Plan your day and stay organized.</p>
+      </header>
+      <section>
+        <div class="tasks-header">
+          <input
+            type="text"
+            id="new-task-input"
+            placeholder="What do you need to do ? "
+          />
+          <input type="time" id="task-time-input" value="12:00" />
+          <button id="add-task-btn" class="btn">Add Task</button>
+        </div>
+      </section>
+    </main>
+    <script src="Javascript/Planner.js"></script>
+    <script src="Javascript/Global.js"></script>
+  </body>
+  
+</html>

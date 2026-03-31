@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/Global.css" />
+    <link rel="stylesheet" href="css/Habit.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Daily Manager</div>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="habit.html" class="active">Habits</a>
+        <a href="planner.html">Planner</a>
+        <a href="notes.html">Notes</a>
+        <a href="progress.html">Progress</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </header>
+
+    <section class="container">
+      <h1>Daily Habits</h1>
+      <p>Track your daily routines to build better habits.</p>
+
+      <div class="card">
+        <div class="flex">
+          <input id="habitInput" placeholder="Enter habit" />
+          <button class="btn" id="addHabitBtn">Add Habit</button>
+        </div>
+
+        <!-- TABLE -->
+        <table class="habit-table">
+          <thead>
+            <tr>
+              <th>Habit</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+              <th>Fri</th>
+              <th>Sat</th>
+              <th>%</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="habitTable"></tbody>
+        </table>
+      </div>
+
+      <!-- Habits list -->
+      <div id="habitList" class="notes-list"></div>
+    </section>
+    
+
+    <script src="Javascript/Habit.js"></script>
+    <script src="Javascript/Global.js"></script>
+  </body>
+</html>

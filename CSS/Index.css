@@ -1,0 +1,36 @@
+.grid-3{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 1rem;
+    flex: 1;
+    max-width: 300px;
+}
+
+
+#total-habits , #completed-habits , #total-tasks {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+#total-habits {
+    color: #5b5dc1;
+}
+
+#completed-habits {
+    color: #7bcf9c;
+}
+#total-tasks {
+    color: #de4fc6;
+}
+
+

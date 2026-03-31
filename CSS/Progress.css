@@ -1,0 +1,66 @@
+.progress-section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+}
+.progress-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1rem;
+  flex: 1;
+  width: 100%;
+  height: 250px;
+  gap: 4rem;
+}
+.progress-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.progress-card p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Circular progress ring styles */
+.circle-wrap {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: 0.75rem auto 1rem;
+}
+.progress-ring {
+  transform: rotate(-90deg);
+  display: block;
+}
+.progress-ring .ring-bg {
+  stroke: #e9eef6;
+}
+.progress-ring .ring {
+  stroke: var(--primary, #7c6cff);
+  transition: stroke-dashoffset 0.6s ease;
+}
+.ring-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.ring-text .percent {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary, #7c6cff);
+}
+.progress-card small {
+  display: block;
+  margin-top: 0.5rem;
+  color: #7b7b7b;
+}
